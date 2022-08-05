@@ -1,0 +1,67 @@
+Welcome to the clean_network wiki!
+
+### 実行
+
+- 初回
+
+```bash
+docker-compose up
+```
+
+- 2 回目実行
+
+```bash
+docker-compose up --remove-orphans
+```
+
+するとサーバが立ち上がる
+
+- Neo4jにアクセスするときは
+
+http://localhost:57474/browser/
+
+初回ログインの時は
+「Connect URL」には「bolt://localhost:57687」を、「Username」には「neo4j」を入力。
+
+- fastapiにアクセスするときは
+
+http://localhost:8000/docs 
+
+サーバが立ち上がった状態で別ウィンドウでターミナルを起動
+
+
+
+
+
+### Docker イメージの作成
+
+docker-compose.yml があるディレクトリで下記コマンドを実行します。
+すると、Docker Image が作成される。
+
+```bash
+docker-compose build
+```
+
+### FastAPI のインストール
+
+依存パッケージをインストールします
+
+```bash
+docker-compose run --entrypoint "poetry install" fastapi
+```
+
+新しい Python パッケージを追加した場合は下記コマンドで再ビルドをします
+
+```bash
+docker-compose build --no-cache
+```
+
+### パッケージのインストール
+
+追加でインストールする場合
+
+例えば、py2neo をインストールする
+
+```bash
+docker-compose run --entrypoint "poetry add py2neo" fastapi
+```
