@@ -22,6 +22,7 @@ http://localhost:57474/browser/
 
 初回ログインの時は
 「Connect URL」には「bolt://localhost:57687」を、「Username」には「neo4j」を入力。
+https://mlog.wlaboratory.com/entry/category/tools/db/neo4j/setup-neo4j-with-docker
 
 - fastapiにアクセスするときは
 
