@@ -1,0 +1,13 @@
+
+dockerの中のbashに入る
+
+`docker-compose exec neo4j bash`
+
+dockerの中のディレクトリーで繋がっているvolumes/neo4j/dataの中にloadしたいデータを付け加える
+
+`volumes/neo4j/data/data_dump/twitter-v2-43.dump`
+
+データの追加方法
+
+`neo4j-admin load --from=/data/data_dump/twitter-v2-43.dump --database=twitter --force --verbose`
+
