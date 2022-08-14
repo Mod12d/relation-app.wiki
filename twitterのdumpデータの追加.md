@@ -14,3 +14,6 @@ dockerの中のディレクトリーで繋がっているvolumes/neo4j/dataの�
 
 `neo4j-admin load --from=/data/data_dump/twitter-v2-43.dump --database=twitter --force --verbose`
 
+
+cypher-shellへの入り方
+ `cypher-shell -u neo4j -p password`
