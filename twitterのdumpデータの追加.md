@@ -1,5 +1,8 @@
+twitterのdumpデータのダウンロード
 
-dockerの中のbashに入る
+https://github.com/neo4j-graph-examples/twitter-v2/tree/main/data
+
+docker-compose upを行った状態で、dockerの中のbashに入る
 
 `docker-compose exec neo4j bash`
 
