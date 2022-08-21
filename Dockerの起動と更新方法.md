@@ -35,10 +35,17 @@ http://localhost:8000/docs
 docker-compose exec neo4j bash
 ```
 
-サーバーのfastapiのbashにアクセス
+サーバーのfastapiのbashにアクセスして実行
 ```bash
 docker-compose exec fastapi bash
+poetry run python ファイル名
 ```
+
+そのままターミナルで実行
+```bash
+docker-compose run --entrypoint "poetry run python ファイル名" fastapi
+```
+
 
 ### Docker イメージの作成
 
