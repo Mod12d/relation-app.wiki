@@ -30,11 +30,15 @@ http://localhost:8000/docs
 
 サーバが立ち上がった状態で別ウィンドウでターミナルを起動
 
-サーバーのneo4jのbash
+サーバーのneo4jのbashにアクセス
 ```bash
-docker-compose exec neo4j /bin/bash
+docker-compose exec neo4j bash
 ```
 
+サーバーのfastapiのbashにアクセス
+```bash
+docker-compose exec fastapi bash
+```
 
 ### Docker イメージの作成
 
