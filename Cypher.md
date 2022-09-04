@@ -4,6 +4,8 @@
 
 - [Neo4j 1日触ってみた備忘録](https://qiita.com/daisuke_high_185/items/713c7ae3f7de511600ef)
 
+- [逆引きcypher](https://gist.github.com/ykst/60ecf2b21fc1ed937ec01af163fdf6a0#file-cypher-md)
+
 
 ## ユニーク制約の作成
 Lable"Person"のProperty"name"にユニーク制約をつけることで名前が重複する人の登録を防ぐことが可能
