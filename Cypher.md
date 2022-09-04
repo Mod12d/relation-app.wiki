@@ -1,6 +1,6 @@
 ## チートシート
 
-- 公式ドキュメント[公式ドキュメント](https://neo4j.com/docs/cypher-refcard/current/)
+- [公式ドキュメント](https://neo4j.com/docs/cypher-refcard/current/)
 
 - [Neo4j 1日触ってみた備忘録](https://qiita.com/daisuke_high_185/items/713c7ae3f7de511600ef)
 
