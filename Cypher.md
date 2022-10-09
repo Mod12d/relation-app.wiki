@@ -6,6 +6,7 @@
 
 - [逆引きcypher](https://gist.github.com/ykst/60ecf2b21fc1ed937ec01af163fdf6a0#file-cypher-md)
 
+- [neo4j 実例で学ぶCypher -2-](https://qiita.com/nakamura-tsuyoshi/items/5ae38b04373a224d9a34)
 
 ## ユニーク制約の作成
 Lable"Person"のProperty"name"にユニーク制約をつけることで名前が重複する人の登録を防ぐことが可能
