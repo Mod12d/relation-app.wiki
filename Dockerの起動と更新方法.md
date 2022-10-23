@@ -1,5 +1,28 @@
 Welcome to the clean_network wiki!
 
+### Docker イメージの作成
+
+docker-compose.yml があるディレクトリで下記コマンドを実行します。
+すると、Docker Image が作成される。
+
+```bash
+docker-compose build
+```
+
+### FastAPI のインストール
+
+依存パッケージをインストールします
+
+```bash
+docker-compose run --entrypoint "poetry install" fastapi
+```
+
+新しい Python パッケージを追加した場合は下記コマンドで再ビルドをします
+
+```bash
+docker-compose build --no-cache
+```
+
 ### 実行
 
 - 初回
@@ -46,29 +69,6 @@ poetry run python ファイル名
 docker-compose run --entrypoint "poetry run python ファイル名" fastapi
 ```
 
-
-### Docker イメージの作成
-
-docker-compose.yml があるディレクトリで下記コマンドを実行します。
-すると、Docker Image が作成される。
-
-```bash
-docker-compose build
-```
-
-### FastAPI のインストール
-
-依存パッケージをインストールします
-
-```bash
-docker-compose run --entrypoint "poetry install" fastapi
-```
-
-新しい Python パッケージを追加した場合は下記コマンドで再ビルドをします
-
-```bash
-docker-compose build --no-cache
-```
 
 ### パッケージのインストール
 
